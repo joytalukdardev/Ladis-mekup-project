@@ -1,0 +1,37 @@
+.service{
+    background: $light-bg;
+    @include grid(31rem);
+    .box{
+        border: $border;
+        padding: 2rem;
+        text-align: center;
+        background: $white;
+        &:hover{
+            background: $black;
+            img{
+                filter: invert(1);
+            }
+            h3{
+                color: $white;
+            }
+            p{
+                color: $white;
+            }
+        }
+        img{
+            height: 8rem;
+            margin-bottom: 0.5rem;
+        }
+        h3{
+            text-transform: capitalize;
+            font-size: 2rem;
+            color: $black;
+            padding: 0.7rem 0;
+        }
+        p{
+            font-size: 1.5rem;
+            color: $light-color;
+            line-height: 2;
+        }
+    }
+}

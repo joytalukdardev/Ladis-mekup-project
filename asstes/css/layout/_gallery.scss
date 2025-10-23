@@ -1,0 +1,22 @@
+.gallery{
+    background: $light-bg;
+    .lightbox{
+        @include grid(31rem);
+        a{
+            height: 30rem;
+            overflow: hidden;
+            border: 1rem solid $white;
+            box-shadow: $box-shadow;
+            &:hover{
+                img{
+                    transform: scale(1.1);
+                }
+            }
+            img{
+                height: 100%;
+                width: 100%;
+                object-fit: cover;
+            }
+        }
+    }
+}

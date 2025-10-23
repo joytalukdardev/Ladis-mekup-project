@@ -1,0 +1,44 @@
+.arrivals{
+
+    .slide{
+        text-align: center;
+        background: $white;
+        &:hover{
+            .image{
+                img{
+                    transform: scale(1.1);
+                }
+            }
+        }
+        .image{
+            height: 30rem;
+            width: 100%;
+            overflow: hidden;
+            img{
+                height: 100%;
+                width: 100%;
+                object-fit: cover;
+            }
+        }
+        .content{
+            padding: 0.5rem;
+            p{
+                font-size: 2rem;
+                color: $black;
+                line-height: 2;
+                padding: 0.5rem 0;
+                text-transform: capitalize;
+                font-weight: 700;
+            }
+            .price{
+                font-size: 2rem;
+                color: $pink;
+                span{
+                    color: $light-color;
+                    font-size: 1.5rem;
+                    text-decoration: line-through;
+                }
+            }
+        }
+    }
+}

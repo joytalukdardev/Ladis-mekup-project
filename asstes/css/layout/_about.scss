@@ -1,0 +1,31 @@
+.about{
+    background: url('/asstes/img/about-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    .content{
+        width: 55rem;
+        background: $white;
+        padding: 3rem;
+
+        span{
+            color: $pink;
+            font-size: 2rem;
+            text-transform: capitalize;
+        }
+        h3{
+            color: $black;
+            font-size: 3rem;
+            padding-top: 1rem;
+            text-transform: capitalize;
+        }
+        p{
+            font-size: 1.5rem;
+            color: $light-color;
+            line-height: 2;
+            padding: 1rem 0;
+        }
+    }
+}

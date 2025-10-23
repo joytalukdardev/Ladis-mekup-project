@@ -1,0 +1,35 @@
+.category {
+    @include grid(16rem);
+
+    .box {
+        &:hover{
+                background: $black;
+        }
+        padding: 2rem;
+        border-radius: .5rem;
+        background: $light-bg;
+        text-align: center;
+
+        &:hover {
+
+            img {
+                filter: invert(1);
+            }
+
+            p {
+                color: $white;
+            }
+        }
+
+        img {
+            height: 10rem;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            font-size: 1.7rem;
+            color: $black;
+            text-transform: capitalize;
+        }
+    }
+}

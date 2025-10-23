@@ -1,0 +1,65 @@
+.blogs{
+    .slide{
+        &:hover{
+            .image{
+                img{
+                    transform: scale(1.1);
+                }
+                .icons{
+                    transform: translateY(0);
+                }
+            }
+        }
+        .image{
+            height: 30rem;
+            width: 100%;
+            overflow: hidden;
+            position: relative;
+            transition: 0.3s;
+            img{
+                height: 100%;
+                width: 100%;
+                object-fit: cover;
+            }
+            .icons{
+                background: $white;
+                position: absolute;
+                bottom: 0;
+                right: 0;
+                left: 0;
+                transform: translateY(10rem);
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                padding: 1.5rem;
+                border: $border;
+                z-index: 10;
+                a{
+                    font-size: 1.5rem;
+                    color: $black;
+                    i{
+                        color: $pink;
+                        padding-right: 0.5rem;
+                    }
+                    &:hover{
+                        color: $pink;
+                    }
+                }
+            }
+        }
+        .content{
+            text-align: center;
+            padding: 1.5rem;
+            h3{
+                font-size: 2rem;
+                color: $black;
+                text-transform: capitalize;
+            }
+            p{
+                padding: 1rem 0;
+                line-height: 2;
+                color: $light-color;
+            }
+        }
+    }
+}

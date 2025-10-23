@@ -1,0 +1,95 @@
+.footer {
+    background: $light-bg;
+
+    .box-container {
+        @include grid(25rem);
+
+        .box {
+            h3 {
+                font-size: 2rem;
+                color: $black;
+                padding: 1rem 0;
+                text-transform: capitalize;
+            }
+
+            .link {
+                padding: 1rem 0;
+                display: block;
+                font-size: 1.5rem;
+                color: $light-color;
+                text-transform: capitalize;
+                i {
+                    padding-right: 0.5rem;
+                    color: $pink;
+                }
+            }
+
+            &:hover {
+                color: $pink;
+
+                i {
+                    padding-right: 1.5rem;
+                }
+            }
+
+        }
+
+        p {
+            font-size: 1.5rem;
+            color: $light-color;
+            padding: 1rem 0;
+
+            i {
+                padding-right: 0.5rem;
+                color: $pink;
+            }
+
+        }
+
+        .share {
+            margin-top: 2rem;
+
+            a {
+                height: 5rem;
+                width: 5rem;
+                background: $white;
+                border: $border;
+                font-size: 2rem;
+                line-height: 4.5rem;
+                color: $black;
+                text-align: center;
+                margin-right: 0.3rem;
+                border-radius: 0.5rem;
+                &:hover {
+                    background: $pink;
+                    color: $white;
+                }
+            }
+        }
+        form{
+            .email{
+                width: 100%;
+                border: $border;
+                padding: 1.2rem 1.4rem;
+                font-size: 1.6rem;
+                color: $light-color;
+                text-transform: none;
+                margin: 1rem 0;
+            }
+        }
+    }
+
+    .credit{
+        text-align: center;
+        font-size: 2rem;
+        margin-top: 3rem;
+        padding: 1rem;
+        border-top: $border;
+        padding-top: 3rem;
+        text-transform: capitalize;
+        color: $light-color;
+        span{
+            color: $pink;
+        }
+    }
+}

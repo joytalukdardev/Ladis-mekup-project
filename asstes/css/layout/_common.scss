@@ -1,0 +1,61 @@
+.btn {
+    display: inline-block;
+    margin-top: 1rem;
+    border: $border;
+    background: $white;
+    padding: 1rem 3rem;
+    font-size: 1.7rem;
+    cursor: pointer;
+    color: $black;
+    text-transform: capitalize;
+
+    &:hover {
+        color: $white;
+        background: $pink;
+    }
+}
+
+section {
+    padding: 5rem 9%;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 4rem;
+
+    h1 {
+        font-size: 3.5rem;
+        color: $black;
+        text-transform: uppercase;
+    }
+
+    p {
+        margin: 1rem auto;
+        font-size: 1.5rem;
+        color: $light-color;
+        max-width: 50rem;
+        line-height: 2;
+    }
+}
+
+.text {
+    padding: 2rem;
+    background: $light-bg;
+    border-radius: .5rem;
+    line-height: 2;
+    font-size: 1.5rem;
+    color: $light-color;
+    position: relative;
+    margin-top: 2rem;
+
+    &::before {
+        content: '';
+        position: absolute;
+        top: -1rem;
+        left: 3rem;
+        height: 2rem;
+        width: 2rem;
+        background: $light-bg;
+        transform: rotate(45deg);
+    }
+}
